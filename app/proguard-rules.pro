@@ -1,0 +1,3 @@
+-keep class com.snowball.fivegtile.FiveGTileService { *; }
+-dontwarn com.topjohnwu.superuser.**
+-keep class com.topjohnwu.superuser.** { *; }

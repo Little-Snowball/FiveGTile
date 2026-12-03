@@ -1,0 +1,16 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+
+# Local environment & IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing secrets & keystores
+*.jks
+*.keystore
+keystore.properties
